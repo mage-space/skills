@@ -77,9 +77,9 @@ The app attaches the character and the audio directly. The connector attaches th
 - `duration`: the shortest option that covers the audio: `"4"`, `"5"`, `"8"`, `"10"`, or `"15"`.
 - `aspect_ratio`: `9:16`, a talking-head framing.
 - `use_character_voices: false`, so the chosen audio is the only voice.
-- An image subject goes in `image`, not `first_image` (Blueberry is the one exception: see the reference). A saved character is a mention only.
+- An image subject goes in `image`, not `first_image`. A saved character is a mention only.
 
-Other models the app offers (Lemon, the other Cherry models, Plum, Plum Max, Blueberry, Blueberry 2): `references/models.md`.
+Other models the app offers (Lemon, the other Cherry models, Plum, Plum Max): `references/models.md`.
 
 ## Run
 
@@ -117,4 +117,4 @@ Deliver the link with the model, resolution, length, and Gems. Tell the user to 
 
 ## References
 
-- `references/models.md`: every model the app offers for lip sync, with ids, resolutions, durations, and what changes on Blueberry.
+- `references/models.md`: every model the app offers for lip sync, with ids, resolutions, durations, and the settings every model takes.
