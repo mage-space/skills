@@ -35,7 +35,7 @@ Send every header in `headers` exactly as returned; storage refuses the PUT (403
 | Seed Audio | `image` (one picture of a person or creature) | none | none |
 | Eleven Speech, Eleven Music | none | none | none |
 
-Opt-in models differ (Berry and Grok Video take one source `video`, not `videos`); their files in `references/models/` list their inputs. `get_model` returns the exact fields (`image_inputs`, `video_inputs`) and the image budget (`max_images`), which characters and references mentioned in the prompt share.
+Opt-in models differ (Grok Video takes one source `video`, not `videos`); their files in `references/models/` list their inputs. `get_model` returns the exact fields (`image_inputs`, `video_inputs`) and the image budget (`max_images`), which characters and references mentioned in the prompt share.
 
 ## Patterns
 

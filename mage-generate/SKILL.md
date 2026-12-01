@@ -91,10 +91,6 @@ Before the first prompt on a model in the conversation, read its file. It covers
 | `seed_audio` | `references/models/seed-audio.md` |
 | `eleven_speech` | `references/models/eleven-speech.md` |
 | `eleven_music` | `references/models/eleven-music.md` |
-| `berry` | `references/models/berry.md` |
-| `blueberry` | `references/models/blueberry.md` |
-| `kiwi` | `references/models/kiwi.md` |
-| `raspberry` | `references/models/raspberry.md` |
 | `plum` | `references/models/plum.md` |
 | `melon` | `references/models/melon.md` |
 | `nano_banana_v2` | `references/models/nano-banana.md` |

@@ -35,7 +35,7 @@ Mango 4 renders short text natively in English, Chinese and 14 other languages; 
 
 ## Inputs in the prompt
 
-- **Models that number their inputs** (Mango, Guava, GPT Image, Nano Banana, Grok, Cherry, Lemon, Plum, Raspberry, Berry): point at each input by its number, `@image1`, `@image2`, and say what to take from it: "the face and hair from @image1", "use only the layout and light of @image2". The model's file shows how Mage numbers your images, characters and references.
+- **Models that number their inputs** (Mango, Guava, GPT Image, Nano Banana, Grok, Cherry, Lemon, Plum): point at each input by its number, `@image1`, `@image2`, and say what to take from it: "the face and hair from @image1", "use only the layout and light of @image2". The model's file shows how Mage numbers your images, characters and references.
 - **A single start frame**, or a model with no numbering: name the subject by what it visibly is ("the blonde woman in the red coat") and spend the prompt on what changes.
 - **Never** write unnumbered pointers: "the reference", "the attached photo", "keep it consistent with the reference image".
 - **Saved characters and references:** mention a handle once, bound to a name ("Ana (@ana) sits…"), then use the name.
@@ -87,7 +87,7 @@ Rules:
 - Keep scene detail short: still-image adjectives drown the motion.
 - One clear action per shot; a 4–5 second clip holds one or two beats.
 - Script cuts only when the user wants several shots. Each model marks shots its own way: Cherry 2 Pro takes `Shot N` or whole-second ranges, the other Cherrys take `Shot N` only, Lemon takes `Shot 1 [0-3s]`. Read the model's file.
-- Describe sound and dialogue only for a model that makes audio (Cherry, Lemon, Plum, Berry, Kiwi, Raspberry, Blueberry; Melon with `generate_audio`). Grok Video makes sound but no speech, and some open models, such as LTX Video, are silent: each model's file says which.
+- Describe sound and dialogue only for a model that makes audio (Cherry, Lemon, Plum; Melon with `generate_audio`). Grok Video makes sound but no speech, and some open models, such as LTX Video, are silent: each model's file says which.
 - No inline flags (`--duration`, `--ar`, `--camerafixed`): they are `config` fields.
 
 ## Likeness: keeping a person on model

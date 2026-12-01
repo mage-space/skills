@@ -85,7 +85,7 @@ Make the minimum changes necessary to fulfill the request. Everything not explic
 - `use_character_voices: false`.
 - The clip must be 4 to 30 seconds long. For a shorter clip, say so and offer Lemon, which takes 1 to 15 seconds.
 
-Other models the app offers (Lemon, the other Cherry models, Plum, Plum Max, Berry), with their clip limits, fields, and settings: `references/models.md`. Read it before using any model but Cherry 2 Pro.
+Other models the app offers (Lemon, the other Cherry models, Plum, Plum Max), with their clip limits, fields, and settings: `references/models.md`. Read it before using any model but Cherry 2 Pro.
 
 ## Run
 

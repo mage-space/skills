@@ -57,7 +57,7 @@ Presets: Boxing Match, Wedding, Dinner Date, Dance Battle, Kissing, Mafia Meetin
 - `resolution`: `480p`. `duration`: `"4"`. `aspect_ratio`: `16:9`.
 - Character images, in order, go in `image` and `additional_images`. Saved characters are mentions only and take no image field.
 
-Four seconds is short for a four-shot preset, so the model compresses it. Offer `8`, `10`, or `15` seconds with the price when the user wants the whole scene to play out. Other models the app offers (Cherry Pro, Cherry, Raspberry, Lemon): `references/models.md`.
+Four seconds is short for a four-shot preset, so the model compresses it. Offer `8`, `10`, or `15` seconds with the price when the user wants the whole scene to play out. Other models the app offers (Cherry Pro, Cherry, Lemon): `references/models.md`.
 
 ## Run
 
